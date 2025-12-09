@@ -1,0 +1,15 @@
+Los agentes en LangChain son sistemas que pueden usar herramientas externas para completar tareas. A diferencia de las cadenas simples que ejecutan una secuencia fija de pasos, los agentes pueden decidir dinámicamente qué acciones tomar basándose en la entrada del usuario.
+
+Un agente típico funciona de la siguiente manera:
+1. Recibe una consulta del usuario
+2. Decide qué herramienta usar (o si necesita usar alguna)
+3. Ejecuta la herramienta y obtiene resultados
+4. Analiza los resultados y decide el siguiente paso
+5. Repite hasta que tenga suficiente información para responder
+
+Las herramientas pueden ser funciones de Python, APIs externas, bases de datos, o cualquier otra funcionalidad que el agente pueda invocar. Ejemplos comunes incluyen calculadoras, motores de búsqueda web, y sistemas de base de datos.
+
+El tipo de agente más común es el ReAct (Reasoning + Acting), que combina razonamiento y acción. El agente genera pensamientos sobre qué hacer, ejecuta acciones, y observa los resultados antes de decidir el siguiente paso.
+
+La memoria en los agentes permite que mantengan contexto entre múltiples interacciones, lo cual es esencial para conversaciones naturales y tareas que requieren múltiples pasos.
+

@@ -1,0 +1,8 @@
+LangChain es un framework de código abierto diseñado para simplificar el desarrollo de aplicaciones con modelos de lenguaje grandes (LLMs). Fue creado para ayudar a los desarrolladores a construir aplicaciones que puedan interactuar con LLMs de manera más eficiente y estructurada.
+
+El framework proporciona una abstracción sobre los LLMs, permitiendo a los desarrolladores cambiar fácilmente entre diferentes proveedores de modelos como OpenAI, HuggingFace, o modelos locales. LangChain también incluye componentes para manejar memoria, cadenas de procesamiento, y agentes que pueden usar herramientas externas.
+
+Una de las características más importantes de LangChain es su sistema de "chains" (cadenas), que permite combinar múltiples componentes de manera secuencial o paralela. Esto es especialmente útil para tareas complejas que requieren múltiples pasos de procesamiento.
+
+LangChain también soporta RAG (Retrieval Augmented Generation), una técnica que combina la recuperación de información de bases de datos vectoriales con la generación de texto, permitiendo que los modelos accedan a información actualizada y específica del dominio.
+

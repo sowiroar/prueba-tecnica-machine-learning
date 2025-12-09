@@ -1,0 +1,13 @@
+Los embeddings son representaciones vectoriales de texto que capturan el significado semántico de las palabras y frases. En el contexto de LangChain, los embeddings se utilizan principalmente para crear bases de datos vectoriales que permiten búsquedas semánticas eficientes.
+
+Cuando trabajas con RAG, el proceso típico incluye:
+1. Dividir documentos en chunks más pequeños
+2. Generar embeddings para cada chunk
+3. Almacenar los embeddings en una base de datos vectorial
+4. Cuando se hace una pregunta, buscar los chunks más relevantes
+5. Usar esos chunks como contexto para generar una respuesta
+
+Los embeddings pueden generarse usando diferentes modelos como OpenAI Embeddings, Sentence Transformers de HuggingFace, o modelos locales. La elección del modelo de embeddings afecta la calidad de las búsquedas semánticas y el costo de la aplicación.
+
+Las bases de datos vectoriales más comunes incluyen Chroma, FAISS, Pinecone, y Weaviate. Cada una tiene sus propias ventajas en términos de rendimiento, escalabilidad y facilidad de uso.
+
